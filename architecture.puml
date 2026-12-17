@@ -1,0 +1,42 @@
+@startuml
+title Внутренняя проверка кода до выдачи ответа
+hide footbox
+skinparam shadowing false
+skinparam sequenceMessageAlign center
+actor "Пользователь\nили агент" as Client
+participant "Приложение" as App
+participant "Модель\n(Ollama)" as Model
+box "Модуль внутренней проверки" #EEF5FA
+participant "Tester" as Tester
+participant "Oracle" as Oracle
+participant "Sandbox\n(Docker)" as Sandbox
+end box
+
+Client -> App : Условие задачи
+App -> Model : Запрос на генерацию кода
+Model --> App : Черновик кода
+App -> Tester : Условие и черновик
+Tester -> Oracle : Условие и сигнатура
+Oracle -> Model : Запрос формулы по условию
+Model --> Oracle : Формула
+Oracle -> Oracle : Выбор входов и расчёт ответов
+Oracle --> Tester : Тесты или ошибка подготовки
+
+opt Тесты готовы
+  Tester -> Sandbox : Код и тесты
+  Sandbox --> Tester : Статус и диагностика
+  loop Ошибка кода и есть попытки (по умолчанию до двух)
+    Tester -> Model : Условие, код и диагностика
+    Model --> Tester : Исправленный код
+    Tester -> Sandbox : Новый код и те же тесты
+    Sandbox --> Tester : Статус и диагностика
+  end
+end
+alt Все тесты пройдены
+  Tester --> App : Проверенный код
+  App --> Client : Ответ с кодом
+else Ошибка или проверка невозможна
+  Tester --> App : Причина остановки
+  App --> Client : Сообщение без кода
+end
+@enduml
