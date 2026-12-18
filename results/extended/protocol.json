@@ -1,0 +1,20 @@
+{
+  "files": {
+    "extended_tasks.py": "891b0e05abbfca843b7cd9cf4719bd77736f0ccf04e744df56554dd424b8c77d",
+    "study_tasks.py": "5142c3e8308cd7f7af00f0bb1e3775e86ae5d2c227bdc676cadc3e1832e49725",
+    "compare.py": "94579bb2445595c1e4d0f90e3f11fe6ffd31ad705ccb9b967cf7098b1e3b1c3f",
+    "oracle.py": "fe5e63a76d4dd8f8bb10c1b20c41e60f75665df866ee2a320b77cab7b14e5279",
+    "study.py": "860df7eef83faff4d4358bf54a1016313992ba3f0a57aa80b8ce03be8c711bb8",
+    "study_check.py": "9b3778d60e93b27847039d0d63bf411f5614e3894be5e1fc10f73fc5f5a56469",
+    "adaptive.py": "98f14575a28185fbb688d4149895d376a0ffe229a9295db8c554e157fda39c22",
+    "early_stop.py": "b7a52277efe2c4acbef983ee57829a17b40258c74f75304b7173e04f5d7b8bb6",
+    "extended_study.py": "111aa337e21a712ca5a7d59c7c6e8d2303fde8c8a4fb066272ab8ecff1defed3",
+    "sandbox.py": "8ed7dec69c48ae5025be419ab5a35ae35dadbd748d45581e8d770ede93145877",
+    "freeze_extended.py": "3fc25bef0b7d81b37664396aaea659dc2fc8db5be22c41cb00209ec0499cb4e9",
+    "docs/METRICS.md": "0e66db226fc10554e789f0a8cd5ff504c208ac064720d56e3612daf738dd3a7c",
+    "docs/EARLY_STOP_ALGORITHM.md": "15140b0c920f331a16ff3a793c102086c0e58f8e1d78e784ab16d4f92cc4fc58",
+    "docs/EXTENDED_EXPERIMENT_METHOD.md": "092f0ad4245ed8f8765428195b12c2e873dcaa38571b4b7a2bf27bf3f81995b5",
+    "docs/TASK_DATASET.md": "57f3f013de6da6b40bb402cbac4c86cc9afc2084246aaef0b7c07151f14dfca2"
+  },
+  "dataset": "98c3e262edef6ad751f6677183e983e8d902e980299825774e4f09169b9bfb40"
+}

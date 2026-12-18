@@ -160,6 +160,9 @@ td,th{padding:.3em;text-align:right}meter{width:55%}h2{border-top:2px solid #198
 
 
 def export(roots,out):
+    if 'protocol' in read(roots[0]/'config.json'):
+        from extended_report import export_extended
+        return export_extended(roots,out)
     out.mkdir(parents=True,exist_ok=True)
     results,attempts,series = [],[],[]
     signature = None

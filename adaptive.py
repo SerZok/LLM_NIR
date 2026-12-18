@@ -27,7 +27,7 @@ def passed(v):
     r = v['open']
     if r['status'] not in ('passed','failed'):
         return set()
-    return {f'Case{i:02}' for i in range(len(PAIRS))}-set(r['failed_cases'])
+    return {f'Case{i:02}' for i in range(r.get('total',len(PAIRS)))}-set(r['failed_cases'])
 
 
 def rank(v):
@@ -55,7 +55,7 @@ def annotate(history,v):
 
 
 def select(history,method):
-    if method not in ('D','C_reg'):
+    if method not in ('D','E','C_reg'):
         return len(history)-1
     best = 0
     for i,v in enumerate(history):
@@ -102,7 +102,7 @@ def prompt(h,m,base,action):
                        f"{x['repeat']} lost={','.join(x['lost'][:3])}")
     return (f"Attempt {len(h)}, base {base}. Current C++:\n{old}\n"
             f"{r['status']}: {HINT[r['status']]} Passed {r.get('passed','?')}, "
-            f"failed {r.get('failed','?')} of {len(PAIRS)}.\n{msg}\nHistory:\n"
+            f"failed {r.get('failed','?')} of {r.get('total',len(PAIRS))}.\n{msg}\nHistory:\n"
             +'\n'.join(history)+'\n'+ACTIONS[action]+
             ' Never repeat a failed solution. Fix the cause for all inputs, no hardcoding. '
             'Return complete C++17, no main, no I/O, no markdown.')

@@ -1,0 +1,25 @@
+﻿seed;task;method;category;level;cohort;selected;stop;correct;effect;score;control;hidden_failed
+42;sum;A;Арифметика;Простой;Пилот;0;baseline;True;same;100;passed;0
+42;sum;B;Арифметика;Простой;Пилот;0;passed;True;same;100;passed;0
+42;sum;C;Арифметика;Простой;Пилот;0;passed;True;same;100;passed;0
+42;sum;D;Арифметика;Простой;Пилот;0;passed;True;same;100;passed;0
+42;sum;D5;Арифметика;Простой;Пилот;0;passed;True;same;100;passed;0
+42;sum;E5;Арифметика;Простой;Пилот;0;passed;True;same;100;passed;0
+42;mod;A;Арифметика;Средний;Пилот;0;baseline;False;same;66;failed;18552
+42;mod;B;Арифметика;Средний;Пилот;2;budget;False;same;66;failed;18552
+42;mod;C;Арифметика;Средний;Пилот;2;budget;False;worse;60;failed;19735
+42;mod;D;Арифметика;Средний;Пилот;0;budget;False;same;66;failed;18552
+42;mod;D5;Арифметика;Средний;Пилот;0;budget;False;same;66;failed;18552
+42;mod;E5;Арифметика;Средний;Пилот;0;return;False;same;66;failed;18552
+42;rotate;A;Битовые операции;Сложный;Пилот;0;baseline;False;same;0;source_error;
+42;rotate;B;Битовые операции;Сложный;Пилот;2;budget;False;same;0;source_error;
+42;rotate;C;Битовые операции;Сложный;Пилот;2;budget;False;same;0;source_error;
+42;rotate;D;Битовые операции;Сложный;Пилот;0;budget;False;same;0;source_error;
+42;rotate;D5;Битовые операции;Сложный;Пилот;0;budget;False;same;0;source_error;
+42;rotate;E5;Битовые операции;Сложный;Пилот;0;return;False;same;0;source_error;
+42;partitions;A;Комбинаторика;Сложный;Новые;0;baseline;False;same;0;source_error;
+42;partitions;B;Комбинаторика;Сложный;Новые;2;budget;False;same;0;source_error;
+42;partitions;C;Комбинаторика;Сложный;Новые;2;budget;False;improved;16;failed;39504
+42;partitions;D;Комбинаторика;Сложный;Новые;0;budget;False;same;0;source_error;
+42;partitions;D5;Комбинаторика;Сложный;Новые;0;budget;False;same;0;source_error;
+42;partitions;E5;Комбинаторика;Сложный;Новые;0;repeat;False;same;0;source_error;

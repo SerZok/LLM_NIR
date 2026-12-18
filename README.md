@@ -1,6 +1,28 @@
 # Проверка C++ перед выдачей
 
-## Парное сравнение четырёх методов
+## Расширенная серия на 100 задачах
+
+[Автономный HTML](results/extended/index.html) · [Результаты](docs/EXTENDED_EXPERIMENT_RESULTS.md) · [Методика](docs/EXTENDED_EXPERIMENT_METHOD.md) · [Набор задач](docs/TASK_DATASET.md) · [Алгоритм E](docs/EARLY_STOP_ALGORITHM.md) · [Метрики](docs/METRICS.md) · [Материалы для магистерской работы](docs/THESIS_MATERIALS_EXTENDED_RU.md)
+
+Серия использует отдельный каталог. В Windows PowerShell из корня проекта с запущенными Ollama и Docker выполните команды ниже. Окружение соответствует [пилоту](docs/REPRODUCIBILITY.md). Для новых измерений укажите свободные пути. Готовые данные в `results/extended` менять не требуется.
+
+```powershell
+python -m unittest
+python early_stop.py
+python freeze_extended.py runs/verified100
+python extended_study.py --smoke --out runs/new-smoke
+python extended_study.py --out runs/new-series --seeds 42
+python extended_study.py --out runs/new-series --seeds 43 44 45 46
+$series = (Get-ChildItem runs/new-series -Directory | Sort-Object Name).FullName
+python study_report.py runs/new-report @series
+python archive_extended.py runs/new-report @series
+python verify_extended.py runs/new-report runs/new-report/evidence.zip
+node test_report.js runs/new-report/index.html 100
+```
+
+Для проверки сохранённых результатов без генерации используйте `python verify_extended.py results/extended results/extended/evidence.zip`. В архиве сохранены в том числе неудачные попытки и неразобранные ответы Ollama. Проверка читает их как данные. Для просмотра откройте index.html локально. Node.js нужен только для дополнительного теста интерфейса.
+
+## Пилотное парное сравнение четырёх методов
 
 В [новой серии](docs/EXPERIMENT_RESULTS.md) общий исходник A исправляют стандартный B, уточнённый C и адаптивный D. Запуск через `python study.py --seeds 42 43 44` использует 24 задачи и изолирует сгенерированный код от GoogleTest и эталонных ответов. Независимый контроль выполняется после фиксации выбора. Старые команды ниже воспроизводят прежние протоколы с ограничениями из [аудита](docs/EXPERIMENT_AUDIT.md).
 

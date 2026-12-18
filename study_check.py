@@ -45,7 +45,7 @@ def flags(code):
     return [k for k,v in patterns.items() if re.search(v,code)]
 
 
-def worker(path, code, pairs):
+def worker(path, code, pairs, timing=None):
     path.mkdir()
     # Declare the contract in this translation unit too, to catch return type errors.
     (path/'source.cpp').write_text(HEAD+'int solve(int,int);\n'+code,encoding='utf8')
@@ -56,7 +56,8 @@ def worker(path, code, pairs):
            '--security-opt=no-new-privileges','--user=65534:65534','--read-only',
            '--tmpfs','/tmp:rw,exec,nosuid,nodev,size=128m,mode=1777',
            '--mount',f'type=bind,src={path.resolve()},dst=/src,readonly',
-           sandbox.IMAGE,'sh','-c',SCRIPT,'nir','128' if pairs is OPEN else '1024']
+           sandbox.IMAGE,'sh','-c',SCRIPT if timing is None else TIMED,'nir',
+           '1024' if pairs is DOMAIN else '128']
     try:
         p = subprocess.run(cmd,input=''.join(f'{a} {b}\n' for a,b in pairs),
                            capture_output=True,timeout=30,encoding='utf8',errors='replace')
@@ -65,6 +66,10 @@ def worker(path, code, pairs):
         raise RuntimeError('sandbox timeout')
     if p.returncode not in (0,10,12,13):
         raise RuntimeError(p.stderr)
+    if timing is not None:
+        stamps,p.stderr = p.stderr.split('\n',1)
+        t0,t1,t2 = map(int,stamps.split())
+        timing.update(compile_s=(t1-t0)/1e9,execute_s=None if p.returncode==10 else (t2-t1)/1e9)
     if p.returncode:
         status = {10:'source_error',12:'timeout',13:'runtime_error'}[p.returncode]
         if 'runtime error:' in p.stderr:
@@ -75,6 +80,12 @@ def worker(path, code, pairs):
                                     or not -2**31<=int(x)<2**31 for x in lines):
         return dict(status='runtime_error',detail='Invalid output protocol')
     return list(map(int,lines))
+
+
+TIMED = (SCRIPT.replace('g++ ', 'start=$(date +%s%N)\ng++ ')
+         .replace('head -c 2048 log;', 'echo "$start $(date +%s%N) 0" >&2; head -c 2048 log;')
+         .replace('timeout -k', 'built=$(date +%s%N)\ntimeout -k')
+         .replace('rc=$?', 'rc=$?\necho "$start $built $(date +%s%N)" >&2'))
 
 
 def check(folder, code, ref, independent=False):

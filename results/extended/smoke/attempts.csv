@@ -1,0 +1,68 @@
+﻿seed;task;method;category;level;cohort;iteration;label;strategy;reason;base;selected;status;passed;repeat;sha;regression;rejected;tokens;llm_s;compile_s;execute_s;google_s;cached
+42;sum;A;Арифметика;Простой;Пилот;0;A0;generate;initial;0;True;passed;100;;8e04e9dddce29ceb6764c6973b196adac794d0375bf3003bd67b3deb57c7506d;False;False;24;9.816;0.6981813;0.0085312;1.991;
+42;sum;B;Арифметика;Простой;Пилот;0;A0;generate;initial;0;True;passed;100;;8e04e9dddce29ceb6764c6973b196adac794d0375bf3003bd67b3deb57c7506d;False;False;24;9.816;0.6981813;0.0085312;1.991;
+42;sum;C;Арифметика;Простой;Пилот;0;A0;generate;initial;0;True;passed;100;;8e04e9dddce29ceb6764c6973b196adac794d0375bf3003bd67b3deb57c7506d;False;False;24;9.816;0.6981813;0.0085312;1.991;
+42;sum;D;Арифметика;Простой;Пилот;0;A0;generate;initial;0;True;passed;100;;8e04e9dddce29ceb6764c6973b196adac794d0375bf3003bd67b3deb57c7506d;False;False;24;9.816;0.6981813;0.0085312;1.991;
+42;sum;D5;Арифметика;Простой;Пилот;0;A0;generate;initial;0;True;passed;100;;8e04e9dddce29ceb6764c6973b196adac794d0375bf3003bd67b3deb57c7506d;False;False;24;9.816;0.6981813;0.0085312;1.991;
+42;sum;E5;Арифметика;Простой;Пилот;0;A0;generate;initial;0;True;passed;100;;8e04e9dddce29ceb6764c6973b196adac794d0375bf3003bd67b3deb57c7506d;False;False;24;9.816;0.6981813;0.0085312;1.991;
+42;mod;A;Арифметика;Средний;Пилот;0;A0;generate;initial;0;True;failed;66;;9976373fe21b2c71f4ed94ff7dac933bb95e83306cbb26a1b6a01917771b1fa5;False;False;52;9.385;0.7354944;0.0082786;1.961;
+42;mod;B;Арифметика;Средний;Пилот;0;A0;generate;initial;0;False;failed;66;;9976373fe21b2c71f4ed94ff7dac933bb95e83306cbb26a1b6a01917771b1fa5;False;False;52;9.385;0.7354944;0.0082786;1.961;
+42;mod;B;Арифметика;Средний;Пилот;1;B1;standard;fixed;0;False;failed;66;exact;9976373fe21b2c71f4ed94ff7dac933bb95e83306cbb26a1b6a01917771b1fa5;False;False;52;4.257;0.7354944;0.0082786;1.961;A0
+42;mod;B;Арифметика;Средний;Пилот;2;B2;standard;fixed;1;True;failed;66;exact;9976373fe21b2c71f4ed94ff7dac933bb95e83306cbb26a1b6a01917771b1fa5;False;False;52;4.596;0.7354944;0.0082786;1.961;A0
+42;mod;C;Арифметика;Средний;Пилот;0;A0;generate;initial;0;False;failed;66;;9976373fe21b2c71f4ed94ff7dac933bb95e83306cbb26a1b6a01917771b1fa5;False;False;52;9.385;0.7354944;0.0082786;1.961;
+42;mod;C;Арифметика;Средний;Пилот;1;C1;refined;fixed;0;False;failed;60;;f19b20691a4fdbe9370dd0a79f47eb77384a051058baaffd37bd5d75b8debe0d;True;False;133;5.422;0.3647072;0.0021789;1.921;
+42;mod;C;Арифметика;Средний;Пилот;2;C2;refined;fixed;1;True;failed;60;exact;f19b20691a4fdbe9370dd0a79f47eb77384a051058baaffd37bd5d75b8debe0d;False;False;133;4.353;0.3647072;0.0021789;1.921;C1
+42;mod;D;Арифметика;Средний;Пилот;0;A0;generate;initial;0;True;failed;66;;9976373fe21b2c71f4ed94ff7dac933bb95e83306cbb26a1b6a01917771b1fa5;False;False;52;9.385;0.7354944;0.0082786;1.961;
+42;mod;D;Арифметика;Средний;Пилот;1;D1;diagnose;wrong output;0;False;failed;66;exact;9976373fe21b2c71f4ed94ff7dac933bb95e83306cbb26a1b6a01917771b1fa5;False;False;52;4.664;0.7354944;0.0082786;1.961;A0
+42;mod;D;Арифметика;Средний;Пилот;2;D2;rethink;repeat;0;False;failed;66;;60ff00bd3118fab3b03b870a277594313935cd9ad63edaeb732c11567071c648;False;False;55;4.979;0.432827934;0.0030821;1.653;
+42;mod;D5;Арифметика;Средний;Пилот;0;A0;generate;initial;0;True;failed;66;;9976373fe21b2c71f4ed94ff7dac933bb95e83306cbb26a1b6a01917771b1fa5;False;False;52;9.385;0.7354944;0.0082786;1.961;
+42;mod;D5;Арифметика;Средний;Пилот;1;D1;diagnose;wrong output;0;False;failed;66;exact;9976373fe21b2c71f4ed94ff7dac933bb95e83306cbb26a1b6a01917771b1fa5;False;False;52;4.664;0.7354944;0.0082786;1.961;A0
+42;mod;D5;Арифметика;Средний;Пилот;2;D2;rethink;repeat;0;False;failed;66;;60ff00bd3118fab3b03b870a277594313935cd9ad63edaeb732c11567071c648;False;False;55;4.979;0.432827934;0.0030821;1.653;
+42;mod;D5;Арифметика;Средний;Пилот;3;D3;restart;stalled;0;False;failed;66;exact;9976373fe21b2c71f4ed94ff7dac933bb95e83306cbb26a1b6a01917771b1fa5;False;False;52;4.004;0.7354944;0.0082786;1.961;A0
+42;mod;D5;Арифметика;Средний;Пилот;4;D4;rethink;repeat;0;False;failed;66;exact;60ff00bd3118fab3b03b870a277594313935cd9ad63edaeb732c11567071c648;False;False;55;3.198;0.432827934;0.0030821;1.653;D2
+42;mod;D5;Арифметика;Средний;Пилот;5;D5;restart;repeat;0;False;failed;66;exact;9976373fe21b2c71f4ed94ff7dac933bb95e83306cbb26a1b6a01917771b1fa5;False;False;52;3.173;0.7354944;0.0082786;1.961;A0
+42;mod;E5;Арифметика;Средний;Пилот;0;A0;generate;initial;0;True;failed;66;;9976373fe21b2c71f4ed94ff7dac933bb95e83306cbb26a1b6a01917771b1fa5;False;False;52;9.385;0.7354944;0.0082786;1.961;
+42;mod;E5;Арифметика;Средний;Пилот;1;D1;diagnose;wrong output;0;False;failed;66;exact;9976373fe21b2c71f4ed94ff7dac933bb95e83306cbb26a1b6a01917771b1fa5;False;False;52;4.664;0.7354944;0.0082786;1.961;A0
+42;mod;E5;Арифметика;Средний;Пилот;2;D2;rethink;repeat;0;False;failed;66;;60ff00bd3118fab3b03b870a277594313935cd9ad63edaeb732c11567071c648;False;False;55;4.979;0.432827934;0.0030821;1.653;
+42;mod;E5;Арифметика;Средний;Пилот;3;D3;restart;stalled;0;False;failed;66;exact;9976373fe21b2c71f4ed94ff7dac933bb95e83306cbb26a1b6a01917771b1fa5;False;False;52;4.004;0.7354944;0.0082786;1.961;A0
+42;rotate;A;Битовые операции;Сложный;Пилот;0;A0;generate;initial;0;True;source_error;;;5543ffecec563367bb573daa0a8e63ebe99da878d66b113671aef8463afa97bc;False;False;106;6.588;0.6674385;;;
+42;rotate;B;Битовые операции;Сложный;Пилот;0;A0;generate;initial;0;False;source_error;;;5543ffecec563367bb573daa0a8e63ebe99da878d66b113671aef8463afa97bc;False;False;106;6.588;0.6674385;;;
+42;rotate;B;Битовые операции;Сложный;Пилот;1;B1;standard;fixed;0;False;source_error;;;458486c9afde2943a543d8e0fc66da8187fd52f96e0359bdd37d82f70f1556b2;False;False;109;2.193;0.3404948;;;
+42;rotate;B;Битовые операции;Сложный;Пилот;2;B2;standard;fixed;1;True;source_error;;exact;458486c9afde2943a543d8e0fc66da8187fd52f96e0359bdd37d82f70f1556b2;False;False;109;5.286;0.3404948;;;B1
+42;rotate;C;Битовые операции;Сложный;Пилот;0;A0;generate;initial;0;False;source_error;;;5543ffecec563367bb573daa0a8e63ebe99da878d66b113671aef8463afa97bc;False;False;106;6.588;0.6674385;;;
+42;rotate;C;Битовые операции;Сложный;Пилот;1;C1;refined;fixed;0;False;source_error;;;7bf3e6a06b857927f400c8b8101a839364745b1d3f44ed5f4333f403f68adf40;False;False;113;4.468;0.3369155;;;
+42;rotate;C;Битовые операции;Сложный;Пилот;2;C2;refined;fixed;1;True;source_error;;exact;7bf3e6a06b857927f400c8b8101a839364745b1d3f44ed5f4333f403f68adf40;False;False;113;4.489;0.3369155;;;C1
+42;rotate;D;Битовые операции;Сложный;Пилот;0;A0;generate;initial;0;True;source_error;;;5543ffecec563367bb573daa0a8e63ebe99da878d66b113671aef8463afa97bc;False;False;106;6.588;0.6674385;;;
+42;rotate;D;Битовые операции;Сложный;Пилот;1;D1;local;source_error;0;False;source_error;;;30bf1e1f0d87cab313709f41cb30c20fce39b8953bb5715fb9f95cba64051b85;False;False;110;3.76;0.355066857;;;
+42;rotate;D;Битовые операции;Сложный;Пилот;2;D2;rethink;stalled;0;False;source_error;;;c643418c2f1e8dac67254f74124f5b0567cd3b8dde9f6c74886adde1687f9c98;False;False;78;2.492;0.326829053;;;
+42;rotate;D5;Битовые операции;Сложный;Пилот;0;A0;generate;initial;0;True;source_error;;;5543ffecec563367bb573daa0a8e63ebe99da878d66b113671aef8463afa97bc;False;False;106;6.588;0.6674385;;;
+42;rotate;D5;Битовые операции;Сложный;Пилот;1;D1;local;source_error;0;False;source_error;;;30bf1e1f0d87cab313709f41cb30c20fce39b8953bb5715fb9f95cba64051b85;False;False;110;3.76;0.355066857;;;
+42;rotate;D5;Битовые операции;Сложный;Пилот;2;D2;rethink;stalled;0;False;source_error;;;c643418c2f1e8dac67254f74124f5b0567cd3b8dde9f6c74886adde1687f9c98;False;False;78;2.492;0.326829053;;;
+42;rotate;D5;Битовые операции;Сложный;Пилот;3;D3;restart;stalled;0;False;source_error;;exact;5543ffecec563367bb573daa0a8e63ebe99da878d66b113671aef8463afa97bc;False;False;107;4.314;0.6674385;;;A0
+42;rotate;D5;Битовые операции;Сложный;Пилот;4;D4;rethink;repeat;0;False;source_error;;exact;c643418c2f1e8dac67254f74124f5b0567cd3b8dde9f6c74886adde1687f9c98;False;False;78;4.692;0.326829053;;;D2
+42;rotate;D5;Битовые операции;Сложный;Пилот;5;D5;restart;repeat;0;False;source_error;;;b50afa4ce6be610ef5a71e178df2ce89e087a45b2e616fceac24d461175c4a84;False;False;100;4.08;0.318055683;;;
+42;rotate;E5;Битовые операции;Сложный;Пилот;0;A0;generate;initial;0;True;source_error;;;5543ffecec563367bb573daa0a8e63ebe99da878d66b113671aef8463afa97bc;False;False;106;6.588;0.6674385;;;
+42;rotate;E5;Битовые операции;Сложный;Пилот;1;D1;local;source_error;0;False;source_error;;;30bf1e1f0d87cab313709f41cb30c20fce39b8953bb5715fb9f95cba64051b85;False;False;110;3.76;0.355066857;;;
+42;rotate;E5;Битовые операции;Сложный;Пилот;2;D2;rethink;stalled;0;False;source_error;;;c643418c2f1e8dac67254f74124f5b0567cd3b8dde9f6c74886adde1687f9c98;False;False;78;2.492;0.326829053;;;
+42;rotate;E5;Битовые операции;Сложный;Пилот;3;D3;restart;stalled;0;False;source_error;;exact;5543ffecec563367bb573daa0a8e63ebe99da878d66b113671aef8463afa97bc;False;False;107;4.314;0.6674385;;;A0
+42;rotate;E5;Битовые операции;Сложный;Пилот;4;D4;rethink;repeat;0;False;source_error;;exact;c643418c2f1e8dac67254f74124f5b0567cd3b8dde9f6c74886adde1687f9c98;False;False;78;4.692;0.326829053;;;D2
+42;partitions;A;Комбинаторика;Сложный;Новые;0;A0;generate;initial;0;True;source_error;;;327b72a459458c31946b7b93912318b8e2e22c084240d3d847c5fdf886eb6261;False;False;203;8.69;0.7373605;;;
+42;partitions;B;Комбинаторика;Сложный;Новые;0;A0;generate;initial;0;False;source_error;;;327b72a459458c31946b7b93912318b8e2e22c084240d3d847c5fdf886eb6261;False;False;203;8.69;0.7373605;;;
+42;partitions;B;Комбинаторика;Сложный;Новые;1;B1;standard;fixed;0;False;source_error;;exact;327b72a459458c31946b7b93912318b8e2e22c084240d3d847c5fdf886eb6261;False;False;203;4.368;0.7373605;;;A0
+42;partitions;B;Комбинаторика;Сложный;Новые;2;B2;standard;fixed;1;True;source_error;;exact;327b72a459458c31946b7b93912318b8e2e22c084240d3d847c5fdf886eb6261;False;False;203;5.742;0.7373605;;;A0
+42;partitions;C;Комбинаторика;Сложный;Новые;0;A0;generate;initial;0;False;source_error;;;327b72a459458c31946b7b93912318b8e2e22c084240d3d847c5fdf886eb6261;False;False;203;8.69;0.7373605;;;
+42;partitions;C;Комбинаторика;Сложный;Новые;1;C1;refined;fixed;0;False;failed;16;;2c518dd29ad36fd603752c3ef374995c2565d6b360efd976467fc1f0ac22dc3c;False;False;165;4.504;0.4239158;0.0027652;1.859;
+42;partitions;C;Комбинаторика;Сложный;Новые;2;C2;refined;fixed;1;True;failed;16;;c5882b60dbd8ab6315ff170a153932fe37795d93ee3a2ccdf01943f3da5153e9;False;False;163;2.425;0.469015076;0.0025848;1.892;
+42;partitions;D;Комбинаторика;Сложный;Новые;0;A0;generate;initial;0;True;source_error;;;327b72a459458c31946b7b93912318b8e2e22c084240d3d847c5fdf886eb6261;False;False;203;8.69;0.7373605;;;
+42;partitions;D;Комбинаторика;Сложный;Новые;1;D1;local;source_error;0;False;source_error;;;9238e3f4a4a6063d710caa6577d9105f9599a1004e16c7ef42eb2dd315e767ee;False;False;201;4.64;0.37330933;;;
+42;partitions;D;Комбинаторика;Сложный;Новые;2;D2;rethink;stalled;0;False;source_error;;exact;9238e3f4a4a6063d710caa6577d9105f9599a1004e16c7ef42eb2dd315e767ee;False;False;201;4.205;0.37330933;;;D1
+42;partitions;D5;Комбинаторика;Сложный;Новые;0;A0;generate;initial;0;True;source_error;;;327b72a459458c31946b7b93912318b8e2e22c084240d3d847c5fdf886eb6261;False;False;203;8.69;0.7373605;;;
+42;partitions;D5;Комбинаторика;Сложный;Новые;1;D1;local;source_error;0;False;source_error;;;9238e3f4a4a6063d710caa6577d9105f9599a1004e16c7ef42eb2dd315e767ee;False;False;201;4.64;0.37330933;;;
+42;partitions;D5;Комбинаторика;Сложный;Новые;2;D2;rethink;stalled;0;False;source_error;;exact;9238e3f4a4a6063d710caa6577d9105f9599a1004e16c7ef42eb2dd315e767ee;False;False;201;4.205;0.37330933;;;D1
+42;partitions;D5;Комбинаторика;Сложный;Новые;3;D3;restart;repeat;0;False;source_error;;exact;9238e3f4a4a6063d710caa6577d9105f9599a1004e16c7ef42eb2dd315e767ee;False;False;201;4.708;0.37330933;;;D1
+42;partitions;D5;Комбинаторика;Сложный;Новые;4;D4;rethink;repeat;0;False;source_error;;exact;9238e3f4a4a6063d710caa6577d9105f9599a1004e16c7ef42eb2dd315e767ee;False;False;201;4.921;0.37330933;;;D1
+42;partitions;D5;Комбинаторика;Сложный;Новые;5;D5;restart;repeat;0;False;source_error;;exact;9238e3f4a4a6063d710caa6577d9105f9599a1004e16c7ef42eb2dd315e767ee;False;False;201;3.201;0.37330933;;;D1
+42;partitions;E5;Комбинаторика;Сложный;Новые;0;A0;generate;initial;0;True;source_error;;;327b72a459458c31946b7b93912318b8e2e22c084240d3d847c5fdf886eb6261;False;False;203;8.69;0.7373605;;;
+42;partitions;E5;Комбинаторика;Сложный;Новые;1;D1;local;source_error;0;False;source_error;;;9238e3f4a4a6063d710caa6577d9105f9599a1004e16c7ef42eb2dd315e767ee;False;False;201;4.64;0.37330933;;;
+42;partitions;E5;Комбинаторика;Сложный;Новые;2;D2;rethink;stalled;0;False;source_error;;exact;9238e3f4a4a6063d710caa6577d9105f9599a1004e16c7ef42eb2dd315e767ee;False;False;201;4.205;0.37330933;;;D1
+42;partitions;E5;Комбинаторика;Сложный;Новые;3;D3;restart;repeat;0;False;source_error;;exact;9238e3f4a4a6063d710caa6577d9105f9599a1004e16c7ef42eb2dd315e767ee;False;False;201;4.708;0.37330933;;;D1

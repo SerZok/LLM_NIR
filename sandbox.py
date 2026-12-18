@@ -100,7 +100,8 @@ int main(){
            '--security-opt=no-new-privileges','--user=65534:65534','--read-only',
            '--tmpfs','/tmp:rw,exec,nosuid,nodev,size=128m,mode=1777',
            '--mount',f'type=bind,src={folder.resolve()},dst=/src,readonly',
-           BASE_IMAGE if exhaustive else IMAGE,'sh','-c',SCRIPT,'nir',
+           BASE_IMAGE if exhaustive else IMAGE,'sh','-c',
+           SCRIPT.replace('head -c 65536','head -c 131072') if len(cases)>24 else SCRIPT,'nir',
            'exhaustive' if exhaustive else 'gtest']
     try:
         p = subprocess.run(cmd, capture_output=True, timeout=30, encoding='utf8', errors='replace')
