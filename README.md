@@ -1,5 +1,11 @@
 # Проверка C++ перед выдачей
 
+## Парное сравнение четырёх методов
+
+В [новой серии](docs/EXPERIMENT_RESULTS.md) общий исходник A исправляют стандартный B, уточнённый C и адаптивный D. Запуск через `python study.py --seeds 42 43 44` использует 24 задачи и изолирует сгенерированный код от GoogleTest и эталонных ответов. Независимый контроль выполняется после фиксации выбора. Старые команды ниже воспроизводят прежние протоколы с ограничениями из [аудита](docs/EXPERIMENT_AUDIT.md).
+
+[HTML и статистика](results/main/index.html) · [Методика](docs/EXPERIMENT_METHOD.md) · [Алгоритм](docs/ADAPTIVE_ALGORITHM.md) · [Команды и среда](docs/REPRODUCIBILITY.md) · [Ограничения](docs/EXPERIMENT_LIMITATIONS.md) · [Материалы для НИР](docs/THESIS_MATERIALS_RU.md)
+
 ## GoogleTest для C++17
 
 Образ nir-gtest:14.2 уже собран на этом компьютере. Команды для повторной сборки и запуска из корня проекта в PowerShell

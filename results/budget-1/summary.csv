@@ -1,0 +1,5 @@
+﻿seed;method;tasks;correct;pct;fixed;fixed_pct;gain_pp;compile;runtime;timeout;ub;invalid;logic;repeats;exact;repeat_pct;regressions;final_regressions;calls;edits;attempts_per_win;generation_s;correction_s;rejected;tokens;open_0;open_1
+42;A;24;15;62.5;0;0.0;0.0;2;0;0;0;0;7;0;0;;0;0;24;0;;42.536;0;0;2144;15;15
+42;B;24;15;62.5;0;0.0;0.0;4;0;0;0;0;14;6;6;66.6667;0;0;33;9;;42.536;26.572;0;3025;15;15
+42;C;24;17;70.8333;2;22.2222;8.3333;3;0;0;0;0;13;4;4;44.4444;1;1;33;9;1;42.536;27.242;0;3187;15;17
+42;D;24;17;70.8333;2;22.2222;8.3333;3;0;0;0;0;13;5;5;55.5556;0;0;33;9;1;42.536;27.01;0;3071;15;17
